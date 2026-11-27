@@ -52,7 +52,7 @@ KEYWORDS = [
 ]
 ALMATY_KEYS = ("almat", "alma ata")
 CITY_MARKERS = ("city", "qala", "kala", "gorod")
-SKIP_KEYS = ("baikon", "baykon", "bayqon")   # Байконур в статистике РК отдельно не показан
+SKIP_KEYS = ("baikon", "baykon", "bayqon", "water")   # Байконур и водоёмы (Waterbody) — не регионы
 
 EXPECTED = [  # 20 регионов в современных границах
     "ОБЛАСТЬ АБАЙ", "АКМОЛИНСКАЯ ОБЛАСТЬ", "АКТЮБИНСКАЯ ОБЛАСТЬ", "АЛМАТИНСКАЯ ОБЛАСТЬ",
