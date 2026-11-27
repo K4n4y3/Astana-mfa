@@ -1,0 +1,5 @@
+label,mae_all_t,mape_all_pct,mae_case_t,mape_case_pct
+kNN [stat],44823.11,32.554,79061.631,28.691
+XGBoost [stat],45756.504,35.325,80281.202,29.346
+Ridge [stat],46559.287,40.592,72953.597,27.129
+Scaling,75379.18,58.344,93657.873,29.045

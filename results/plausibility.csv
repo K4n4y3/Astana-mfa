@@ -1,0 +1,6 @@
+label,reported_t,predicted_t,reported_to_predicted,ape_case_pct,mape_other_regions_pct,backtest_mape_pct,share_backtest_pct
+kNN [stat],571788.8,367388.93,1.556,35.747,22.93,18.004,11.712
+XGBoost [stat],571788.8,372413.579,1.535,34.869,29.277,18.908,11.712
+Interpolation,571788.8,351220.757,1.628,38.575,19.829,19.692,8.108
+Ridge [stat],571788.8,467800.979,1.222,18.186,33.835,29.983,58.559
+Scaling,571788.8,318090.418,1.798,44.369,63.284,51.913,27.027
